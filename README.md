@@ -62,8 +62,8 @@ Corpus équilibré multi-locuteurs (*speaker-disjoint*) couvrant **Allemand, Ang
 
 ### 1. Cloner le dépôt
 ```bash
-git clone [https://github.com/Mohamed20324/audio-mining-studio.git](https://github.com/Mohamed20324/audio-mining-project.git)
-cd audio-mining-studio
+git clone [https://github.com/Mohamed20324/audio-mining-project.git](https://github.com/Mohamed20324/audio-mining-project.git)
+cd audio-mining-project
 ```
 
 ### 2. Lancer le Backend (FastAPI — Port `8000`)
