@@ -53,11 +53,10 @@ Corpus équilibré multi-locuteurs (*speaker-disjoint*) couvrant **Allemand, Ang
 * **Choix de 10 s :** gain net de +2,37 pts par rapport à 5 s (réduction de variance par la loi des grands nombres), alors que 15 s n'apporte que +0,37 pt pour +50 % de latence.
 * **Mode Brut vs Calibré :** le mode Brut (`argmax`) est retenu par défaut pour la décision finale (89,92 %), tandis que le calibrateur fournit la distribution de confiance pour l'interface et le garde-fou.
 
-| Validation selon $M$ et temps EM | Matrice de Confusion — Test 10 s (`GMM-512`) |
-| :---: | :---: |
-| ![Validation GMM](assets/image.png) | ![Matrice de Confusion](assets/image copy.png) | ![Architecture du Pipeline](assets/image copy2.png)
+| Validation selon $M$ et temps EM | Matrice de Confusion — Test 10 s (`GMM-512`) | Architecture du Pipeline |
+| :---: | :---: | :---: |
+| ![Validation GMM](assets/image.png) | ![Matrice de Confusion](assets/Matrice_confusion.png) | ![Architecture du Pipeline](assets/pipeline.png) |
 
----
 
 ## Installation et Lancement en Local
 
