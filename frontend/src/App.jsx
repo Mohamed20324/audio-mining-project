@@ -5,7 +5,8 @@ import {
   FileText, RefreshCw, ShieldAlert
 } from 'lucide-react';
 
-const API_BASE = 'http://127.0.0.1:8000';
+const API_BASE = import.meta.env.DEV ? 'http://127.0.0.1:8000' : '';
+
 
 const TARGET_LANGUAGES = [
   { code: 'none', label: 'Aucune traduction' },

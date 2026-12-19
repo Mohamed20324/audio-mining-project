@@ -6,7 +6,7 @@ import asyncio
 import warnings
 import concurrent.futures
 from typing import Optional
-
+from fastapi.staticfiles import StaticFiles
 import av
 import joblib
 import requests
@@ -395,7 +395,8 @@ async def run_audio_pipeline(
     if activer_tts and texte_tts:
         nom_tts = generer_tts(texte_tts, code_langue=langue_tts, genre=genre_voix, prefixe=base_nom)
         if nom_tts:
-            tts_url = f"http://127.0.0.1:8000/media/synthese/{nom_tts}"
+            tts_url = f"/media/synthese/{nom_tts}"
+
 
     return {
         "fichier": nom_orig,
@@ -443,3 +444,6 @@ def run_text_pipeline(req: TextRequest):
         "tts_url": tts_url,
         "fichier_traduction": chemin_trad,
     }
+FRONTEND_DIST = os.path.join(DOSSIER_PROJET, "frontend", "dist")
+if os.path.exists(FRONTEND_DIST):
+    app.mount("/", StaticFiles(directory=FRONTEND_DIST, html=True), name="frontend")
