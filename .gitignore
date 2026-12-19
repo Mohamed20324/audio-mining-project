@@ -1,0 +1,30 @@
+# Datasets volumineux & matrices MFCC
+1_dataset_raw/
+2_dataset_clean/
+3_dataset_mfcc/
+
+# Sorties générées à l'exécution
+5_transcriptions/
+6_traductions/
+7_synthese_vocale/
+backend/temp_uploads/
+
+# Modèles intermédiaires (on conserve uniquement gmm_512 et calibration.pkl)
+4_models_gmm/gmm_8/
+4_models_gmm/gmm_16/
+4_models_gmm/gmm_64/
+4_models_gmm/gmm_128/
+4_models_gmm/gmm_256/
+
+# Python & Jupyter
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+.env
+.DS_Store
