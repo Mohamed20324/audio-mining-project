@@ -1,0 +1,12 @@
+spaces
+torch
+transformers
+librosa
+soundfile
+av
+numpy
+scikit-learn
+joblib
+requests
+deep-translator
+edge-tts

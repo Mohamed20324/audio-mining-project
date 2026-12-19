@@ -9,7 +9,7 @@ Système complet d'**Audio Mining** développé dans le cadre du **Master Scienc
 
 Le projet associe un classifieur acoustique statistique (**39 MFCC + CMVN + GMM-512**) conçu de zéro sur un corpus multi-locuteurs multilingue à un pipeline hybride de **transcription (OpenAI Whisper)**, **traduction automatique multilingue** et **synthèse vocale neuronale (Edge-TTS)**, piloté via une application Web **FastAPI / React**.
 
-> **Démo en ligne :** `[Lien Hugging Face Spaces / démo à ajouter ici]`
+> **Démo en ligne :** `[https://huggingface.co/spaces/Moha23/audio-mining-project]`
 
 ---
 
