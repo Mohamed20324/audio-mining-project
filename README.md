@@ -55,7 +55,7 @@ Corpus équilibré multi-locuteurs (*speaker-disjoint*) couvrant **Allemand, Ang
 
 | Validation selon $M$ et temps EM | Matrice de Confusion — Test 10 s (`GMM-512`) |
 | :---: | :---: |
-| ![Validation GMM](assets/resultats_gmm.png) | ![Matrice de Confusion](assets/resultats_gmm.png) |
+| ![Validation GMM](assets/image.png) | ![Matrice de Confusion](assets/image copy.png) | ![Architecture du Pipeline](assets/image copy2.png)
 
 ---
 
@@ -63,7 +63,7 @@ Corpus équilibré multi-locuteurs (*speaker-disjoint*) couvrant **Allemand, Ang
 
 ### 1. Cloner le dépôt
 ```bash
-git clone [https://github.com/Mohamed20324/audio-mining-studio.git](https://github.com/Mohamed20324/audio-mining-studio.git)
+git clone [https://github.com/Mohamed20324/audio-mining-studio.git](https://github.com/Mohamed20324/audio-mining-project.git)
 cd audio-mining-studio
 ```
 
@@ -92,6 +92,6 @@ Ouvrir **`http://localhost:5173`** dans le navigateur.
 Ce projet a été réalisé en binôme dans le cadre du module **Audio Mining (Master SDSI — S3, FST Fès, 2026–2027)** :
 
 * **Mohamed El Mardi** — [@Mohamed20324](https://github.com/Mohamed20324)
-* **[Arraoui Abderrahmane]** — [@abderrahmanearraoui](https://github.com/abderrahmanearraoui)
+* **Arraoui Abderrahmane** — [@abderrahmanearraoui](https://github.com/abderrahmanearraoui)
 
 **Encadré par :** Pr. Kharroubi Jamal (Faculté des Sciences et Techniques de Fès).
